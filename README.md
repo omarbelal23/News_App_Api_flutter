@@ -1,17 +1,31 @@
-# news_app
+# 📰 News App
 
-A new Flutter project.
+**Description:**  
+This is a News App built with Flutter and Dio, fetching real-time news from NewsAPI.  
+It helped me learn how to work with APIs, JSON, Models, and build dynamic UIs.
 
-## Getting Started
+## 🚀 Features
+- Fetch news based on categories  
+- Display title, description, and image for each article  
+- Safe handling of null values  
+- Simple and clean UI for easy browsing
 
-This project is a starting point for a Flutter application.
+## 📚 Skills Learned
+- JSON & API integration  
+- Using factory constructors & fromJson  
+- Async & Await, FutureBuilder in Flutter  
+- Handling Dio exceptions  
+- Converting data models into widgets  
 
-A few resources to get you started if this is your first Flutter project:
+## 💻 Technologies
+- Flutter  
+- Dart  
+- Dio package  
+- NewsAPI  
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## 🔗 API
+- Real-time news fetched from NewsAPI.org  
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
-"# News_App_Api_flutter" 
+## ⚡ Notes
+- This project is for learning and practice purposes  
+- API key should be kept secure and replaced with your own
